@@ -1,0 +1,7 @@
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/config.local.json
+__pycache__/
+enlaces_videos.xlsx
+~$*.xlsx

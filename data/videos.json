@@ -1,0 +1,512 @@
+{
+  "_instrucciones": "Pega cada URL entre comillas. Un enlace vacío lleva al canal. 'publicado': false oculta el río hasta que lo subas. El primer río publicado aparece como 'último sobrevuelo'. Instrucciones completas en README.md.",
+  "canales": {
+    "youtube": "https://www.youtube.com/channel/UC5pqdGZcXtpsfUHL9JDLBiQ",
+    "youtube_shorts": "https://www.youtube.com/channel/UC5pqdGZcXtpsfUHL9JDLBiQ/shorts",
+    "facebook": "https://www.facebook.com/profile.php?id=61595658071878",
+    "tiktok": "https://www.tiktok.com/@world_rivers_"
+  },
+  "rios": [
+    {
+      "id": "murray",
+      "publicado": false,
+      "nombre": {
+        "es": "Río Murray",
+        "en": "Murray River"
+      },
+      "paises": {
+        "es": "Australia",
+        "en": "Australia"
+      },
+      "tramo": {
+        "es": "De los Alpes Australianos al Murray Mouth",
+        "en": "From the Australian Alps to the Murray Mouth"
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": null,
+      "duracion": null,
+      "imagen": {
+        "src": "img/rivers/murray",
+        "lugar": {
+          "es": "Mannum, Australia Meridional",
+          "en": "Mannum, South Australia"
+        },
+        "lat": -34.86,
+        "lon": 139.31,
+        "ancho_km": 21.1
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": [
+        {
+          "titulo": {
+            "es": "Lago Hume",
+            "en": "Lake Hume"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Barmah–Millewa",
+            "en": "Barmah–Millewa"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Llega el Darling",
+            "en": "The Darling joins"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Riverland y Morgan",
+            "en": "Riverland and Morgan"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Murray Mouth",
+            "en": "Murray Mouth"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        }
+      ]
+    },
+    {
+      "id": "magdalena-hr",
+      "publicado": false,
+      "nombre": {
+        "es": "Río Magdalena en alta resolución",
+        "en": "Magdalena River in high resolution"
+      },
+      "paises": {
+        "es": "Colombia",
+        "en": "Colombia"
+      },
+      "tramo": {
+        "es": "Honda, La Dorada y Puerto Salgar",
+        "en": "Honda, La Dorada and Puerto Salgar"
+      },
+      "imagenes": "1 m",
+      "km": null,
+      "duracion": "8:40",
+      "imagen": {
+        "src": "img/rivers/magdalena",
+        "lugar": {
+          "es": "Honda → La Dorada, Colombia",
+          "en": "Honda → La Dorada, Colombia"
+        },
+        "lat": 5.38,
+        "lon": -74.7,
+        "ancho_km": 22.2
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": []
+    },
+    {
+      "id": "negro-hr",
+      "publicado": false,
+      "nombre": {
+        "es": "Río Negro en alta resolución",
+        "en": "Río Negro in high resolution"
+      },
+      "paises": {
+        "es": "Cundinamarca, Colombia",
+        "en": "Cundinamarca, Colombia"
+      },
+      "tramo": {
+        "es": "De la quebrada Volcanes al río Magdalena",
+        "en": "From the Volcanes creek to the Magdalena River"
+      },
+      "imagenes": "1 m",
+      "km": null,
+      "duracion": "19:43",
+      "imagen": null,
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": []
+    },
+    {
+      "id": "cusiana-hr",
+      "publicado": false,
+      "nombre": {
+        "es": "Río Cusiana en alta resolución",
+        "en": "Cusiana River in high resolution"
+      },
+      "paises": {
+        "es": "Boyacá y Casanare, Colombia",
+        "en": "Boyacá and Casanare, Colombia"
+      },
+      "tramo": {
+        "es": "De la quebrada Las Cañas al río Meta",
+        "en": "From the Las Cañas creek to the Meta River"
+      },
+      "imagenes": "1 m",
+      "km": null,
+      "duracion": "17:37",
+      "imagen": {
+        "src": "img/rivers/cusiana",
+        "lugar": {
+          "es": "Llegada al río Meta, Casanare",
+          "en": "Joining the Meta River, Casanare"
+        },
+        "lat": 4.62,
+        "lon": -71.97,
+        "ancho_km": 18.6
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": []
+    },
+    {
+      "id": "magdalena",
+      "publicado": true,
+      "nombre": {
+        "es": "Río Magdalena",
+        "en": "Magdalena River"
+      },
+      "paises": {
+        "es": "Colombia",
+        "en": "Colombia"
+      },
+      "tramo": {
+        "es": "Del Macizo Colombiano al mar Caribe",
+        "en": "From the Colombian Massif to the Caribbean Sea"
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 1730,
+      "duracion": "16:33",
+      "imagen": {
+        "src": "img/rivers/barranca",
+        "lugar": {
+          "es": "Barrancabermeja y el Sogamoso, Colombia",
+          "en": "Barrancabermeja and the Sogamoso, Colombia"
+        },
+        "lat": 7.08,
+        "lon": -73.86,
+        "ancho_km": 19.2
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": [
+        {
+          "titulo": {
+            "es": "El Quimbo y Betania",
+            "en": "El Quimbo and Betania"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Neiva y la Tatacoa",
+            "en": "Neiva and the Tatacoa"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Girardot",
+            "en": "Girardot"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Honda, La Dorada y el Río Negro",
+            "en": "Honda, La Dorada and the Río Negro"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Barrancabermeja y el Sogamoso",
+            "en": "Barrancabermeja and the Sogamoso"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Mompox y la Ciénaga de Zapatosa",
+            "en": "Mompox and the Zapatosa Marsh"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Brazo de Loba y el Cauca",
+            "en": "The Loba Branch and the Cauca"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Canal del Dique",
+            "en": "Canal del Dique"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Ciénaga Grande",
+            "en": "Ciénaga Grande"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Barranquilla y Bocas de Ceniza",
+            "en": "Barranquilla and Bocas de Ceniza"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        }
+      ]
+    },
+    {
+      "id": "nilo",
+      "publicado": true,
+      "nombre": {
+        "es": "Río Nilo",
+        "en": "Nile River"
+      },
+      "paises": {
+        "es": "Tanzania · Uganda · Sudán del Sur · Sudán · Egipto",
+        "en": "Tanzania · Uganda · South Sudan · Sudan · Egypt"
+      },
+      "tramo": {
+        "es": "De las fuentes del Kagera al Mediterráneo",
+        "en": "From the Kagera headwaters to the Mediterranean"
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 6802,
+      "duracion": "44:36",
+      "imagen": {
+        "src": "img/rivers/nilo",
+        "foco": "78%",
+        "lugar": {
+          "es": "Esna → Luxor, Egipto",
+          "en": "Esna → Luxor, Egypt"
+        },
+        "lat": 25.52,
+        "lon": 32.61,
+        "ancho_km": 26.3
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": [
+        {
+          "titulo": {
+            "es": "Lago Victoria",
+            "en": "Lake Victoria"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "El Sudd",
+            "en": "The Sudd"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Donde se unen los dos Nilos",
+            "en": "Where the two Niles meet"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Lago Nasser y la presa de Asuán",
+            "en": "Lake Nasser & the Aswan High Dam"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "De El Cairo al Mediterráneo",
+            "en": "Cairo to the Mediterranean"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "El brazo de Damieta",
+            "en": "The Damietta Branch"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        }
+      ]
+    },
+    {
+      "id": "parana",
+      "publicado": true,
+      "nombre": {
+        "es": "Río Paraná",
+        "en": "Paraná River"
+      },
+      "paises": {
+        "es": "Brasil · Paraguay · Argentina",
+        "en": "Brazil · Paraguay · Argentina"
+      },
+      "tramo": {
+        "es": "De la Serra da Mantiqueira al Río de la Plata",
+        "en": "From the Mantiqueira range to the Río de la Plata"
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 4519,
+      "duracion": "27:31",
+      "imagen": {
+        "src": "img/rivers/parana",
+        "lugar": {
+          "es": "Embalse de Itaipú, Brasil y Paraguay",
+          "en": "Itaipú reservoir, Brazil and Paraguay"
+        },
+        "lat": -25.2,
+        "lon": -54.58,
+        "ancho_km": 29.2
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": [
+        {
+          "titulo": {
+            "es": "Itaipú y la Triple Frontera",
+            "en": "Itaipú and the Triple Frontier"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Confluencia con el Paraguay",
+            "en": "Where the Paraguay joins"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Río de la Plata",
+            "en": "Río de la Plata"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        },
+        {
+          "titulo": {
+            "es": "Yacyretá",
+            "en": "Yacyretá"
+          },
+          "youtube": "",
+          "facebook": "",
+          "tiktok": ""
+        }
+      ]
+    },
+    {
+      "id": "cusiana",
+      "publicado": true,
+      "nombre": {
+        "es": "Río Cusiana",
+        "en": "Cusiana River"
+      },
+      "paises": {
+        "es": "Boyacá y Casanare, Colombia",
+        "en": "Boyacá and Casanare, Colombia"
+      },
+      "tramo": {
+        "es": "De la cordillera Oriental al río Meta",
+        "en": "From the Eastern Andes to the Meta River"
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 292,
+      "duracion": null,
+      "imagen": {
+        "src": "img/rivers/cusiana",
+        "lugar": {
+          "es": "Llegada al río Meta, Casanare",
+          "en": "Joining the Meta River, Casanare"
+        },
+        "lat": 4.62,
+        "lon": -71.97,
+        "ancho_km": 18.6
+      },
+      "video": {
+        "youtube": "",
+        "facebook": "",
+        "tiktok": ""
+      },
+      "reels": []
+    }
+  ]
+}
