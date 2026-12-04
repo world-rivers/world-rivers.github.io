@@ -320,7 +320,7 @@
       if (playable) {
         a.addEventListener("click", function (e) {
           e.preventDefault();
-          play(wide, pl, v[pl], pl === "tiktok" ? "tall" : "wide", fill(t("playFull"), { river: name }) + " · " + PLATFORMS[pl].name, wideOpen);
+          play(wide, pl, v[pl], pl === "youtube" ? "wide" : "tall", fill(t("playFull"), { river: name }) + " · " + PLATFORMS[pl].name, wideOpen);
           fullBtns.forEach(function (x) { x.removeAttribute("aria-current"); });
           a.setAttribute("aria-current", "true");
         });
