@@ -59,7 +59,7 @@ La franja se guarda a 720 px de ancho en `.webp` y `.jpg`, girada para que el r�
 
 ## Después de cambiar archivos
 
-`index.html` carga `site.css`, `site.js` y `videos.js` con `?v=…` al final. Si cambias alguno y el navegador sigue mostrando lo anterior, sube ese número (por ejemplo `?v=20261203c` → `?v=20261210`) en las tres líneas de `index.html`.
+`index.html` carga `site.css`, `site.js` y `videos.js` con `?v=…` al final. Si cambias alguno y el navegador sigue mostrando lo anterior, sube ese número (por ejemplo `?v=20261206` → `?v=20261210`) en las tres líneas de `index.html`.
 
 ## Idioma
 

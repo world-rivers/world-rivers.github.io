@@ -237,6 +237,122 @@ window.WORLD_RIVERS = {
       "reels": []
     },
     {
+      "id": "meta",
+      "region": [
+        "colombia",
+        "suramerica"
+      ],
+      "publicado": true,
+      "nombre": {
+        "es": "Río Meta",
+        "en": "Meta River"
+      },
+      "paises": {
+        "es": "Colombia · Venezuela",
+        "en": "Colombia · Venezuela"
+      },
+      "tramo": {
+        "es": "De los Andes al Orinoco",
+        "en": "From the Andes to the Orinoco"
+      },
+      "descripcion": {
+        "es": "Sus aguas nacen en el páramo de Chingaza, bajan por la cordillera Oriental por Fómeque, Quetame y Guayabetal y salen a los Llanos, donde el Guayuriba y el Metica forman el Meta. Pasa por Puerto López, recibe al Guatiquía, al Manacacías, al Cusiana y al Casanare, cruza Puerto Gaitán y Orocué, se abre en un cauce trenzado de playas e islas y, desde Nueva Antioquia, marca la frontera con Venezuela hasta entregar sus aguas al Orinoco en Puerto Carreño. Mide unos 800 km desde donde se unen sus ríos andinos y más de 1.000 contando sus cabeceras; el recorrido del video, desde el nacimiento del río Negro, mide 1.135 km.",
+        "en": "Its waters rise in the Chingaza páramo, run down the Eastern Andes past Fómeque, Quetame and Guayabetal and reach the Llanos, where the Guayuriba and the Metica form the Meta. It passes Puerto López, takes in the Guatiquía, the Manacacías, the Cusiana and the Casanare, flows past Puerto Gaitán and Orocué, spreads into a braided channel of beaches and islands and, from Nueva Antioquia on, forms the border with Venezuela until it meets the Orinoco at Puerto Carreño. It is about 800 km long from where its Andean rivers join and more than 1,000 km counting its headwaters; the route in the video, from the source of the Río Negro, is 1,135 km."
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 1135,
+      "duracion": "14:28",
+      "imagen": {
+        "src": "img/rivers/meta",
+        "lugar": {
+          "es": "Llegada al Orinoco, Puerto Carreño",
+          "en": "Joining the Orinoco, Puerto Carreño"
+        },
+        "lat": 6.24,
+        "lon": -67.61,
+        "ancho_km": 22.0
+      },
+      "video": {
+        "youtube": "https://youtu.be/epUU36MArag",
+        "facebook": "https://www.facebook.com/reel/2223120868239763",
+        "tiktok": "https://www.tiktok.com/@world_rivers_/video/7715952855680650526"
+      },
+      "reels": [
+        {
+          "titulo": {
+            "es": "De los Andes a los Llanos",
+            "en": "From the Andes to the Llanos"
+          },
+          "youtube": "https://youtube.com/shorts/tpvIb-vPPhk",
+          "facebook": "https://www.facebook.com/reel/2116376665667014",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716081069992267039"
+        },
+        {
+          "titulo": {
+            "es": "Donde nace el Meta",
+            "en": "Where the Meta is born"
+          },
+          "youtube": "https://youtube.com/shorts/dmDmtpwNC0Q",
+          "facebook": "https://www.facebook.com/reel/1679926670186579",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716084740029222175"
+        },
+        {
+          "titulo": {
+            "es": "El Meta trenzado",
+            "en": "The braided Meta"
+          },
+          "youtube": "https://youtube.com/shorts/lLM_YjQMges",
+          "facebook": "https://www.facebook.com/reel/1513406847335784",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716088955019463967"
+        },
+        {
+          "titulo": {
+            "es": "Llegada al Orinoco",
+            "en": "Into the Orinoco"
+          },
+          "youtube": "https://youtube.com/shorts/lqUbzyI8hgk",
+          "facebook": "https://www.facebook.com/reel/2721687871582577",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716091708861189406"
+        },
+        {
+          "titulo": {
+            "es": "Camoa, Metica y Meta",
+            "en": "Camoa – Metica – Meta"
+          },
+          "youtube": "https://youtube.com/shorts/hMFm9NH1Xyc",
+          "facebook": "https://www.facebook.com/reel/1704002101371870",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716095060567182622"
+        },
+        {
+          "titulo": {
+            "es": "El Manacacías",
+            "en": "The Manacacías"
+          },
+          "youtube": "https://youtube.com/shorts/g2ItVJN7ENo",
+          "facebook": "https://www.facebook.com/reel/1693111719149498",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716098465507347742"
+        },
+        {
+          "titulo": {
+            "es": "El Cusiana",
+            "en": "The Cusiana"
+          },
+          "youtube": "https://youtube.com/shorts/r43qrW1hlXg",
+          "facebook": "https://www.facebook.com/reel/1791947671881259",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716102870344420621"
+        },
+        {
+          "titulo": {
+            "es": "El Casanare",
+            "en": "The Casanare"
+          },
+          "youtube": "https://youtube.com/shorts/O1YMspNi5Zg",
+          "facebook": "https://www.facebook.com/reel/2353648225458090",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716106506801909022"
+        }
+      ]
+    },
+    {
       "id": "murray",
       "region": "australasia",
       "publicado": true,
