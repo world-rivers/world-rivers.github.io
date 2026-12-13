@@ -109,7 +109,7 @@ window.WORLD_RIVERS = {
         "es": "Asia",
         "en": "Asia"
       },
-      "imagen": null
+      "imagen": "img/rivers/yangtze"
     },
     {
       "id": "australasia",
@@ -233,6 +233,46 @@ window.WORLD_RIVERS = {
         "youtube": "",
         "facebook": "",
         "tiktok": ""
+      },
+      "reels": []
+    },
+    {
+      "id": "yangtze",
+      "region": "asia",
+      "publicado": true,
+      "nombre": {
+        "es": "Río Chang Jiang",
+        "en": "Chang Jiang (Yangtze River)"
+      },
+      "paises": {
+        "es": "China",
+        "en": "China"
+      },
+      "tramo": {
+        "es": "De la meseta del Tíbet al mar de China Oriental",
+        "en": "From the Tibetan Plateau to the East China Sea"
+      },
+      "descripcion": {
+        "es": "El río más largo de Asia, conocido también como Yangtsé. Nace en el glaciar Geladandong, en la meseta de Qinghai, como Tuotuo; sigue como Tongtian y como Jinsha, da media vuelta en la Primera Curva de Shigu y se encajona en el Salto del Tigre, entre montañas de más de 5.000 m. Desde Yibin se llama Chang Jiang: pasa por Chongqing, cruza las Tres Gargantas y su presa, recibe las aguas de los lagos Dongting y Poyang, sigue por Wuhan y Nanjing y llega al mar de China Oriental en Shanghái. Mide unos 6.300 km y su cuenca, de 1,8 millones de km², es la más grande de China. El recorrido del video mide 6.627 km porque sigue unos 80 km mar adentro, hasta las islas Shengsi.",
+        "en": "Asia's longest river, also known as the Yangtze. It rises at the Geladandong glacier, on the Qinghai plateau, as the Tuotuo; it continues as the Tongtian and the Jinsha, doubles back at the First Bend at Shigu and plunges through Tiger Leaping Gorge, between peaks over 5,000 m. From Yibin on it is the Chang Jiang: it passes Chongqing, cuts through the Three Gorges and their dam, takes in the waters of Dongting and Poyang lakes, flows past Wuhan and Nanjing and reaches the East China Sea at Shanghai. It is about 6,300 km long and its basin, 1.8 million km², is the largest in China. The route in the video is 6,627 km long because it continues about 80 km out to sea, to the Shengsi Islands."
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 6627,
+      "duracion": "40:11",
+      "imagen": {
+        "src": "img/rivers/yangtze",
+        "lugar": {
+          "es": "La Primera Curva, Shigu (Yunnan)",
+          "en": "The First Bend, Shigu (Yunnan)"
+        },
+        "lat": 26.98,
+        "lon": 99.96,
+        "ancho_km": 26.0
+      },
+      "video": {
+        "youtube": "https://youtu.be/albSkH4G8Ro",
+        "facebook": "https://www.facebook.com/reel/2532403110580868",
+        "tiktok": "https://www.tiktok.com/@world_rivers_/video/7718697555747441951"
       },
       "reels": []
     },
