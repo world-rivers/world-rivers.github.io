@@ -347,7 +347,7 @@ window.WORLD_RIVERS = {
             "en": "The great meanders of Jingjiang"
           },
           "youtube": "https://youtube.com/shorts/bvnN3oDNFoo",
-          "facebook": "",
+          "facebook": "https://www.facebook.com/reel/1663098402259558",
           "instagram": "https://www.instagram.com/reel/DhJd5gOtr2k/",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721154985433632031"
         },
