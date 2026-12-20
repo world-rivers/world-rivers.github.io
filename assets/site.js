@@ -5,7 +5,7 @@
   var T = {
     es: {
       title: "World Rivers · Ríos del mundo vistos desde el espacio",
-      description: "Sobrevuelos satelitales continuos de los ríos del mundo, del nacimiento a la desembocadura, sin narración. Videos en YouTube, Facebook y TikTok.",
+      description: "Sobrevuelos satelitales continuos de los ríos del mundo, del nacimiento a la desembocadura, sin narración. Videos en YouTube, Facebook, Instagram y TikTok.",
       skip: "Ir a los sobrevuelos",
       navLabel: "Secciones", langLabel: "Idioma",
       navFlyovers: "Regiones", navHow: "Cómo se hace", navChannels: "Canales",
@@ -22,7 +22,7 @@
       seeVideos: "Ver los videos", videosCount: "sobrevuelo completo + {n} reels", videosCount0: "sobrevuelo completo",
       fullTitle: "Sobrevuelo completo",
       playFull: "Sobrevuelo del {river}", playOn: "Reproducir aquí en {platform}", playReelOn: "Reproducir aquí: {reel} en {platform}", openOn: "↗ Abrir en {platform}",
-      diskNote1: "YouTube no reproduce videos dentro de una página abierta desde el disco.", diskNote2: "Abre el sitio con ver_sitio.bat (o ya publicado en GitHub) y se verá aquí. Facebook y TikTok sí funcionan.",
+      diskNote1: "YouTube no reproduce videos dentro de una página abierta desde el disco.", diskNote2: "Abre el sitio con ver_sitio.bat (o ya publicado en GitHub) y se verá aquí. Facebook, Instagram y TikTok sí funcionan.",
       alsoOn: "También en:",
       flyoversTitle: "Sobrevuelos por región",
       howTitle: "Cómo se hace",
@@ -31,8 +31,8 @@
       f3t: "Escala", f3d: "Una vista de 19,2 km de ancho, un píxel de la imagen por píxel de pantalla. La cámara solo se aleja para que quepan los lagos, embalses y deltas.",
       f4t: "Pueblos", f4d: "Los nombres de ciudades, pueblos y caseríos vienen de OpenStreetMap. Sin narración; subtítulos en español, inglés, francés, ruso, chino y árabe.",
       channelsTitle: "Síguenos",
-      channelsLede: "Los sobrevuelos completos están en YouTube; los reels, en YouTube Shorts, Facebook y TikTok. Cuéntanos en los comentarios qué río quieres ver.",
-      chYoutube: "Sobrevuelos completos y Shorts", chFacebook: "Videos y reels",
+      channelsLede: "Los sobrevuelos completos están en YouTube; los reels, en YouTube Shorts, Facebook, Instagram y TikTok. Cuéntanos en los comentarios qué río quieres ver.",
+      chYoutube: "Sobrevuelos completos y Shorts", chFacebook: "Videos y reels", chInstagram: "Reels y videos",
       credits: "Contiene datos Copernicus Sentinel modificados (2023–2025), procesados con Microsoft Planetary Computer · Nombres de lugares © colaboradores de OpenStreetMap · Ríos: GEOGLOWS e IGAC.",
       origin: "Hecho en Colombia, donde la idea nació viendo los ríos desde la carretera.",
       watchFull: "Sobrevuelo completo",
@@ -47,7 +47,7 @@
     },
     en: {
       title: "World Rivers · Rivers from source to mouth, seen from space",
-      description: "Continuous satellite flyovers of the world's rivers, from source to mouth, with no narration. Videos on YouTube, Facebook and TikTok.",
+      description: "Continuous satellite flyovers of the world's rivers, from source to mouth, with no narration. Videos on YouTube, Facebook, Instagram and TikTok.",
       skip: "Skip to the flyovers",
       navLabel: "Sections", langLabel: "Language",
       navFlyovers: "Regions", navHow: "How it's made", navChannels: "Channels",
@@ -64,7 +64,7 @@
       seeVideos: "Watch the videos", videosCount: "full flyover + {n} reels", videosCount0: "full flyover",
       fullTitle: "Full flyover",
       playFull: "{river} flyover", playOn: "Play here on {platform}", playReelOn: "Play here: {reel} on {platform}", openOn: "↗ Open on {platform}",
-      diskNote1: "YouTube won't play inside a page opened from disk.", diskNote2: "Open the site with ver_sitio.bat (or once it is on GitHub) and it will play here. Facebook and TikTok do work.",
+      diskNote1: "YouTube won't play inside a page opened from disk.", diskNote2: "Open the site with ver_sitio.bat (or once it is on GitHub) and it will play here. Facebook, Instagram and TikTok do work.",
       alsoOn: "Also on:",
       flyoversTitle: "Flyovers by region",
       howTitle: "How it's made",
@@ -73,8 +73,8 @@
       f3t: "Scale", f3d: "A view 19.2 km across, one image pixel per screen pixel. The camera only pulls back to fit lakes, reservoirs and deltas.",
       f4t: "Towns", f4d: "Names of cities, towns and hamlets come from OpenStreetMap. No narration; subtitles in Spanish, English, French, Russian, Chinese and Arabic.",
       channelsTitle: "Follow along",
-      channelsLede: "Full flyovers are on YouTube; reels are on YouTube Shorts, Facebook and TikTok. Tell us in the comments which river you'd like to see next.",
-      chYoutube: "Full flyovers and Shorts", chFacebook: "Videos and reels",
+      channelsLede: "Full flyovers are on YouTube; reels are on YouTube Shorts, Facebook, Instagram and TikTok. Tell us in the comments which river you'd like to see next.",
+      chYoutube: "Full flyovers and Shorts", chFacebook: "Videos and reels", chInstagram: "Reels and videos",
       credits: "Contains modified Copernicus Sentinel data (2023–2025), processed with Microsoft Planetary Computer · Place names © OpenStreetMap contributors · Rivers: GEOGLOWS and IGAC.",
       origin: "Made in Colombia, where the idea was born watching rivers from the road.",
       watchFull: "Full flyover",
@@ -149,6 +149,7 @@
     youtube: { name: "YouTube", icon: "youtube", channel: "youtube" },
     shorts: { name: "YouTube Shorts", icon: "shorts", channel: "youtube_shorts" },
     facebook: { name: "Facebook", icon: "facebook", channel: "facebook" },
+    instagram: { name: "Instagram", icon: "instagram", channel: "instagram" },
     tiktok: { name: "TikTok", icon: "tiktok", channel: "tiktok" }
   };
 
@@ -186,6 +187,10 @@
     if (platform === "facebook") {
       return /facebook\.com\//.test(url) ? "https://www.facebook.com/plugins/video.php?href=" + encodeURIComponent(url) + "&show_text=false&autoplay=true&allowfullscreen=true" : null;
     }
+    if (platform === "instagram") {
+      var g = url.match(/instagram\.com\/(?:[^/]+\/)?(reel|reels|p|tv)\/([A-Za-z0-9_-]+)/);
+      return g ? "https://www.instagram.com/" + (g[1] === "reels" ? "reel" : g[1]) + "/" + g[2] + "/embed/" : null;
+    }
     if (platform === "tiktok") {
       var k = tiktokId(url);
       return k ? "https://www.tiktok.com/player/v1/" + k + "?autoplay=1&music_info=0&description=0&rel=0" : null;
@@ -196,6 +201,7 @@
   function setShape(box, shape) {
     box.classList.toggle("player--wide", shape === "wide");
     box.classList.toggle("player--tall", shape === "tall");
+    box.classList.toggle("player--ig", shape === "ig");
   }
 
   /* "↗ Open on …" under a player: a way out if a platform refuses to play inside the page */
@@ -309,7 +315,9 @@
     var wideOpen = openLink(wide);
     var actions = node.querySelector(".actions--river");
     var fullBtns = [];
-    ["youtube", "facebook", "tiktok"].forEach(function (pl) {
+    ["youtube", "facebook", "instagram", "tiktok"].forEach(function (pl) {
+      /* Instagram takes videos up to 20 minutes: no link, no button (rather than sending people to the profile) */
+      if (pl === "instagram" && !embedUrl(pl, v[pl])) return;
       var a = link(pl, v[pl]);
       a.className = "btn btn--line";
       a.appendChild(svg(PLATFORMS[pl].icon));
@@ -320,7 +328,7 @@
       if (playable) {
         a.addEventListener("click", function (e) {
           e.preventDefault();
-          play(wide, pl, v[pl], pl === "youtube" ? "wide" : "tall", fill(t("playFull"), { river: name }) + " · " + PLATFORMS[pl].name, wideOpen);
+          play(wide, pl, v[pl], pl === "youtube" ? "wide" : (pl === "instagram" ? "ig" : "tall"), fill(t("playFull"), { river: name }) + " · " + PLATFORMS[pl].name, wideOpen);
           fullBtns.forEach(function (x) { x.removeAttribute("aria-current"); });
           a.setAttribute("aria-current", "true");
         });
@@ -355,7 +363,8 @@
         var n = document.createElement("span"); n.className = "reel-n"; n.textContent = String(i + 1).padStart(2, "0");
         var title = document.createElement("span"); title.className = "reel-title"; title.textContent = pick(reel.titulo);
         var links = document.createElement("span"); links.className = "reel-links";
-        [["shorts", reel.youtube], ["facebook", reel.facebook], ["tiktok", reel.tiktok]].forEach(function (p) {
+        [["shorts", reel.youtube], ["facebook", reel.facebook], ["instagram", reel.instagram], ["tiktok", reel.tiktok]].forEach(function (p) {
+          if (p[0] === "instagram" && !embedUrl(p[0], p[1])) return;
           var a = link(p[0], p[1]);
           a.appendChild(svg(PLATFORMS[p[0]].icon));
           var playable = !!embedUrl(p[0], p[1]);
@@ -365,7 +374,7 @@
           if (playable) {
             a.addEventListener("click", function (e) {
               e.preventDefault();
-              play(tall, p[0], p[1], "tall", lab, tallOpen);
+              play(tall, p[0], p[1], p[0] === "instagram" ? "ig" : "tall", lab, tallOpen);
               list.querySelectorAll("a[aria-current]").forEach(function (x) { x.removeAttribute("aria-current"); });
               list.querySelectorAll("li").forEach(function (x) { x.classList.remove("is-playing"); });
               a.setAttribute("aria-current", "true");

@@ -1,5 +1,6 @@
 /* World Rivers: lista de ríos y videos del sitio. Instrucciones completas en README.md.
-   - Edita solo lo que está entre comillas. Un enlace vacío ("") lleva al canal.
+   - Edita solo lo que está entre comillas. Un enlace vacío ("") lleva al canal;
+     en Instagram, un enlace vacío no muestra el botón (videos de más de 20 minutos).
    - "publicado": false oculta el río.
    - "region" de cada río: colombia, suramerica, norteamerica, artico, europa, africa, siberia, asia
      o australasia (las regiones de HydroSHEDS, con Colombia aparte). Un río puede ir en varias:
@@ -12,6 +13,7 @@ window.WORLD_RIVERS = {
     "youtube": "https://www.youtube.com/channel/UC5pqdGZcXtpsfUHL9JDLBiQ",
     "youtube_shorts": "https://www.youtube.com/channel/UC5pqdGZcXtpsfUHL9JDLBiQ/shorts",
     "facebook": "https://www.facebook.com/profile.php?id=61595658071878",
+    "instagram": "https://www.instagram.com/world_rivers__/",
     "tiktok": "https://www.tiktok.com/@world_rivers_"
   },
   "regiones": [
@@ -161,6 +163,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "",
         "facebook": "",
+        "instagram": "",
         "tiktok": ""
       },
       "reels": []
@@ -192,6 +195,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "",
         "facebook": "",
+        "instagram": "",
         "tiktok": ""
       },
       "reels": []
@@ -232,6 +236,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "",
         "facebook": "",
+        "instagram": "",
         "tiktok": ""
       },
       "reels": []
@@ -272,9 +277,121 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/albSkH4G8Ro",
         "facebook": "https://www.facebook.com/reel/2532403110580868",
+        "instagram": "",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7718697555747441951"
       },
-      "reels": []
+      "reels": [
+        {
+          "titulo": {
+            "es": "Donde nace el Yangtsé",
+            "en": "Where the Yangtze begins"
+          },
+          "youtube": "https://youtube.com/shorts/4j0s8Qb-sE8",
+          "facebook": "https://www.facebook.com/reel/1679401303983121",
+          "instagram": "https://www.instagram.com/reel/DhFMmqdNnSC/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720538949831232781"
+        },
+        {
+          "titulo": {
+            "es": "La Primera Curva y el Salto del Tigre",
+            "en": "The First Bend and Tiger Leaping Gorge"
+          },
+          "youtube": "https://youtube.com/shorts/mB93HbdbOFs",
+          "facebook": "https://www.facebook.com/reel/1473622184837275",
+          "instagram": "https://www.instagram.com/reel/DhFQXnSt4of/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720541400990846238"
+        },
+        {
+          "titulo": {
+            "es": "La presa de Baihetan",
+            "en": "Baihetan Dam"
+          },
+          "youtube": "https://youtube.com/shorts/MwCh5lodVNE",
+          "facebook": "https://www.facebook.com/reel/1174492405135515",
+          "instagram": "https://www.instagram.com/reel/DhGtDzKNwL6/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720756190686219550"
+        },
+        {
+          "titulo": {
+            "es": "Yibin: donde empieza el Chang Jiang",
+            "en": "Yibin: where the Chang Jiang begins"
+          },
+          "youtube": "https://youtube.com/shorts/c2Mm4s0a44A",
+          "facebook": "https://www.facebook.com/reel/1176014334922467",
+          "instagram": "https://www.instagram.com/reel/DhGwoqJtAUa/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721166489344052511"
+        },
+        {
+          "titulo": {
+            "es": "Chongqing: donde el Jialing llega al Yangtsé",
+            "en": "Chongqing: where the Jialing meets the Yangtze"
+          },
+          "youtube": "https://youtube.com/shorts/ZtB6u2ATjUk",
+          "facebook": "https://www.facebook.com/reel/2269725063940803",
+          "instagram": "https://www.instagram.com/reel/DhHYSCFN5Bq/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720850773856242974"
+        },
+        {
+          "titulo": {
+            "es": "Las Tres Gargantas y su presa",
+            "en": "The Three Gorges and the Three Gorges Dam"
+          },
+          "youtube": "https://youtube.com/shorts/1MOBDpv-5ro",
+          "facebook": "https://www.facebook.com/reel/1700853034753854",
+          "instagram": "https://www.instagram.com/reel/DhHZoJPtkNv/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720856592261893406"
+        },
+        {
+          "titulo": {
+            "es": "Los grandes meandros de Jingjiang",
+            "en": "The great meanders of Jingjiang"
+          },
+          "youtube": "https://youtube.com/shorts/bvnN3oDNFoo",
+          "facebook": "",
+          "instagram": "https://www.instagram.com/reel/DhJd5gOtr2k/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721154985433632031"
+        },
+        {
+          "titulo": {
+            "es": "El lago Dongting",
+            "en": "Dongting Lake"
+          },
+          "youtube": "https://youtube.com/shorts/gFO-dAW77rw",
+          "facebook": "https://www.facebook.com/reel/1170125462060069",
+          "instagram": "https://www.instagram.com/reel/DhHgAm7t642/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720864254831775007"
+        },
+        {
+          "titulo": {
+            "es": "Wuhan: donde el Han llega al Yangtsé",
+            "en": "Wuhan: where the Han meets the Yangtze"
+          },
+          "youtube": "https://youtube.com/shorts/8EUJ3LMzjCg",
+          "facebook": "https://www.facebook.com/reel/1891848045302146",
+          "instagram": "https://www.instagram.com/reel/DhHjUAzNNm0/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7720878762627271967"
+        },
+        {
+          "titulo": {
+            "es": "El lago Poyang",
+            "en": "Poyang Lake"
+          },
+          "youtube": "https://youtube.com/shorts/xa22sfIRStw",
+          "facebook": "https://www.facebook.com/reel/2198779390715157",
+          "instagram": "https://www.instagram.com/reel/DhJW8czNJUa/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721139257884314911"
+        },
+        {
+          "titulo": {
+            "es": "Donde el Yangtsé llega al mar",
+            "en": "Where the Yangtze meets the sea"
+          },
+          "youtube": "https://youtube.com/shorts/GILwL5Vx-n8",
+          "facebook": "https://www.facebook.com/reel/1664140625204680",
+          "instagram": "https://www.instagram.com/reel/DhJcbTItZiF/",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721151650295024926"
+        }
+      ]
     },
     {
       "id": "meta",
@@ -315,6 +432,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/epUU36MArag",
         "facebook": "https://www.facebook.com/reel/2223120868239763",
+        "instagram": "https://www.instagram.com/reel/Dg-0OttNMDv",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7715952855680650526"
       },
       "reels": [
@@ -325,6 +443,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/tpvIb-vPPhk",
           "facebook": "https://www.facebook.com/reel/2116376665667014",
+          "instagram": "https://www.instagram.com/reel/DhASc1dNEQZ",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716081069992267039"
         },
         {
@@ -334,6 +453,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/dmDmtpwNC0Q",
           "facebook": "https://www.facebook.com/reel/1679926670186579",
+          "instagram": "https://www.instagram.com/reel/DhATGSstB5q",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716084740029222175"
         },
         {
@@ -343,6 +463,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/lLM_YjQMges",
           "facebook": "https://www.facebook.com/reel/1513406847335784",
+          "instagram": "https://www.instagram.com/reel/DhATmyfN2nv",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716088955019463967"
         },
         {
@@ -352,6 +473,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/lqUbzyI8hgk",
           "facebook": "https://www.facebook.com/reel/2721687871582577",
+          "instagram": "https://www.instagram.com/reel/DhAUCrltNyp",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716091708861189406"
         },
         {
@@ -361,6 +483,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/hMFm9NH1Xyc",
           "facebook": "https://www.facebook.com/reel/1704002101371870",
+          "instagram": "https://www.instagram.com/reel/DhAUgkpNFYk",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716095060567182622"
         },
         {
@@ -370,6 +493,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/g2ItVJN7ENo",
           "facebook": "https://www.facebook.com/reel/1693111719149498",
+          "instagram": "https://www.instagram.com/reel/DhAVBTLNks_",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716098465507347742"
         },
         {
@@ -379,6 +503,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/r43qrW1hlXg",
           "facebook": "https://www.facebook.com/reel/1791947671881259",
+          "instagram": "https://www.instagram.com/reel/DhAWJ3BtUAx/",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716102870344420621"
         },
         {
@@ -388,6 +513,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/O1YMspNi5Zg",
           "facebook": "https://www.facebook.com/reel/2353648225458090",
+          "instagram": "https://www.instagram.com/reel/DhAalo9tPt4/",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7716106506801909022"
         }
       ]
@@ -428,6 +554,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/0xb8IhSYy40",
         "facebook": "https://www.facebook.com/reel/2432832640588266",
+        "instagram": "https://www.instagram.com/reel/Dg9aeDCNehP",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7714865561330535711"
       },
       "reels": [
@@ -438,6 +565,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/g_lFgjHLCic",
           "facebook": "https://www.facebook.com/reel/4705480749777807",
+          "instagram": "https://www.instagram.com/reel/Dg-qkm5txR-",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7714945941928742175"
         },
         {
@@ -447,6 +575,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/3Lh1lYCr96U",
           "facebook": "https://www.facebook.com/reel/2371474840059597",
+          "instagram": "https://www.instagram.com/reel/Dg-q90pNxc-",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7714948948665830687"
         },
         {
@@ -456,6 +585,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/FGKt0BndM_Q",
           "facebook": "https://www.facebook.com/reel/1715040983529377",
+          "instagram": "https://www.instagram.com/reel/Dg-xYTgNbsm",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7714968528264252703"
         },
         {
@@ -465,6 +595,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/4_2wVt_jNYA",
           "facebook": "https://www.facebook.com/reel/1855392408947229",
+          "instagram": "https://www.instagram.com/reel/Dg-zS3xN-Y0",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7714973038474743071"
         },
         {
@@ -474,6 +605,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/rPx6_-lu_bY",
           "facebook": "https://www.facebook.com/reel/1154050760779107",
+          "instagram": "https://www.instagram.com/reel/Dg-zoq-NXLH",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7714976703340236046"
         }
       ]
@@ -517,6 +649,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/gA5vJ3d2ryo",
         "facebook": "https://www.facebook.com/reel/29813245448366127",
+        "instagram": "https://www.instagram.com/reel/Dg8tsWRtDr9",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7712979694034947358"
       },
       "reels": [
@@ -527,6 +660,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/zz3eG7khlBE",
           "facebook": "https://www.facebook.com/reel/3069634320054182",
+          "instagram": "https://www.instagram.com/reel/Dg9TzvVN57u",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7712994293375405343"
         },
         {
@@ -536,6 +670,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/psUmp0zdXsw",
           "facebook": "https://www.facebook.com/reel/1210593441545296",
+          "instagram": "https://www.instagram.com/reel/Dg9ULk1NjIH",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713080687124827423"
         },
         {
@@ -545,6 +680,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/vfQBMJim39E",
           "facebook": "https://www.facebook.com/reel/4558145604331257",
+          "instagram": "https://www.instagram.com/reel/Dg9UgW3tyfW",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713084935929629982"
         },
         {
@@ -554,6 +690,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/f27z_8R-I7s",
           "facebook": "https://www.facebook.com/reel/1614095770518409",
+          "instagram": "https://www.instagram.com/reel/Dg9U0N8Ntue",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713088639709842718"
         },
         {
@@ -563,6 +700,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/q8jm3wDpTXI",
           "facebook": "https://www.facebook.com/reel/1404195414958188",
+          "instagram": "https://www.instagram.com/reel/Dg9VK-VNMKq",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713099008188730655"
         },
         {
@@ -572,6 +710,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/BUzuBZf5mbA",
           "facebook": "https://www.facebook.com/reel/2122461111727715",
+          "instagram": "https://www.instagram.com/reel/Dg9VuoNt-4q",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713108814718881054"
         },
         {
@@ -581,6 +720,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/89q4D0CPhHw",
           "facebook": "https://www.facebook.com/reel/30046116464996148",
+          "instagram": "https://www.instagram.com/reel/Dg9WTCAthRw",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713112796765949214"
         },
         {
@@ -590,6 +730,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/jMMbZ85AhjQ",
           "facebook": "https://www.facebook.com/reel/1683516136593136",
+          "instagram": "https://www.instagram.com/reel/Dg9WkTINOmJ",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713116779987389726"
         },
         {
@@ -599,6 +740,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/oQi--3H7E7c",
           "facebook": "https://www.facebook.com/reel/2034694373867554",
+          "instagram": "https://www.instagram.com/reel/Dg9XDsctQbT",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713122285070175519"
         },
         {
@@ -608,6 +750,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/y-DeEY7GFpQ",
           "facebook": "https://www.facebook.com/reel/1801410357798066",
+          "instagram": "https://www.instagram.com/reel/Dg9XVWNNQYa",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7713125768527678750"
         }
       ]
@@ -649,6 +792,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/7pI7zMhB3WI",
         "facebook": "https://www.facebook.com/reel/2154099931981903",
+        "instagram": "",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711980119610510623"
       },
       "reels": [
@@ -659,6 +803,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/7Mig6otdCis",
           "facebook": "https://www.facebook.com/reel/1879828643173021",
+          "instagram": "https://www.instagram.com/reel/Dg9X0MaNB5x",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711981367126510879"
         },
         {
@@ -668,6 +813,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/u0FkAmmdnL8",
           "facebook": "https://www.facebook.com/reel/2208219003910195",
+          "instagram": "https://www.instagram.com/reel/Dg9YMI0Nn4n",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711981948150795551"
         },
         {
@@ -677,6 +823,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/lZHK5KAedkQ",
           "facebook": "https://www.facebook.com/reel/1538925414740511",
+          "instagram": "https://www.instagram.com/reel/Dg9YvXLNgW0",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711984145374792991"
         },
         {
@@ -686,6 +833,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/vXDzFKUBZ3E",
           "facebook": "https://www.facebook.com/reel/1165034989306457",
+          "instagram": "https://www.instagram.com/reel/Dg9ZBR8Nyye",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711984633847500062"
         },
         {
@@ -695,6 +843,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/q7juHXY15vk",
           "facebook": "https://www.facebook.com/reel/1530269022495581",
+          "instagram": "https://www.instagram.com/reel/Dg9ZftptVF5",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711985241233083679"
         },
         {
@@ -704,6 +853,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/TKHuhv4eW34",
           "facebook": "https://www.facebook.com/reel/1126620103551370",
+          "instagram": "https://www.instagram.com/reel/Dg9aDattX3V",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7711985875281825055"
         }
       ]
@@ -744,6 +894,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/vVm-XgDzlko",
         "facebook": "https://www.facebook.com/reel/1169262822499512",
+        "instagram": "https://www.instagram.com/reel/Dg8rplotXeD",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7709391037596192031"
       },
       "reels": []
@@ -784,6 +935,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/wdxRmt8M7jY",
         "facebook": "https://www.facebook.com/reel/1581725277321377",
+        "instagram": "",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7708125150708878623"
       },
       "reels": [
@@ -794,6 +946,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/WeWRbrxeajc",
           "facebook": "https://www.facebook.com/reel/2981950572181395",
+          "instagram": "https://www.instagram.com/reel/Dg8gvhgNrXj",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7708121357606751519"
         },
         {
@@ -803,6 +956,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/ykEkLoT10LU",
           "facebook": "https://www.facebook.com/reel/894843703656149",
+          "instagram": "https://www.instagram.com/reel/Dg8hci7tIdP",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7708122089877671199"
         },
         {
@@ -812,6 +966,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/iZrQpYgc_lk",
           "facebook": "https://www.facebook.com/reel/1458606229807135",
+          "instagram": "https://www.instagram.com/reel/Dg8iQ_3tTJt",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7708122669216025886"
         },
         {
@@ -821,6 +976,7 @@ window.WORLD_RIVERS = {
           },
           "youtube": "https://youtube.com/shorts/yiw_dZKq6Vs",
           "facebook": "https://www.facebook.com/reel/2636617053524052",
+          "instagram": "https://www.instagram.com/reel/Dg8itX_tIWl",
           "tiktok": "https://www.tiktok.com/@world_rivers_/video/7708123790215007502"
         }
       ]
@@ -861,6 +1017,7 @@ window.WORLD_RIVERS = {
       "video": {
         "youtube": "https://youtu.be/odWyTjLDcv8",
         "facebook": "https://www.facebook.com/reel/1143348921406139",
+        "instagram": "https://www.instagram.com/reel/Dg8a1-dNDKv",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7706978099786681630"
       },
       "reels": []

@@ -1,4 +1,4 @@
-"""Copia los enlaces de enlaces_videos.xlsx a data/videos.js.
+"""Copia los enlaces de enlaces_videos.xlsx a data/videos.js (YouTube, Facebook, Instagram y TikTok).
 
 Uso (desde la carpeta del sitio):  python tools/importar_enlaces.py
 
@@ -36,12 +36,14 @@ def region_de(texto):
     return "otros"
 
 
-def limpio(valor):
+def limpio(valor, donde=""):
     if valor is None:
         return ""
     v = str(valor).strip()
     if v and not re.match(r"^https?://", v):
-        print(f"  aviso: '{v}' no parece un enlace (debe empezar por https://)")
+        # p. ej. "> 20 minutos. No es posible subirlo": en el sitio ese botón no aparece
+        print(f"  nota: {donde} '{v}' no es un enlace; se toma como no disponible")
+        return ""
     if "facebook.com/share/" in v:
         print(f"  aviso: {v} es un enlace corto de Facebook; el reproductor del sitio no lo acepta.\n"
               "         Ábrelo en el navegador y copia la dirección a la que lleva (facebook.com/reel/…).")
@@ -78,12 +80,13 @@ def main():
                    "nombre": {"es": nombre, "en": nombre}, "paises": {"es": "", "en": ""},
                    "tramo": {"es": "", "en": ""}, "descripcion": {"es": "", "en": ""},
                    "imagenes": "Sentinel-2 · 10 m", "km": None, "duracion": None, "imagen": None,
-                   "video": {"youtube": "", "facebook": "", "tiktok": ""}, "reels": []}
+                   "video": {"youtube": "", "facebook": "", "instagram": "", "tiktok": ""}, "reels": []}
             datos["rios"].insert(0, rio)
             rios[codigo] = rio
             print(f"  río nuevo: {codigo} ({nombre}) — completa su descripción e imagen en videos.js")
-        enlaces = {"youtube": limpio(f.get("YouTube")), "facebook": limpio(f.get("Facebook")),
-                   "tiktok": limpio(f.get("TikTok"))}
+        donde = f"{codigo} / {tipo} /"
+        enlaces = {"youtube": limpio(f.get("YouTube"), donde), "facebook": limpio(f.get("Facebook"), donde),
+                   "instagram": limpio(f.get("Instagram"), donde), "tiktok": limpio(f.get("TikTok"), donde)}
         if tipo.lower().startswith("sobrevuelo"):
             destino = rio.setdefault("video", {})
             pub = str(f.get("¿Publicado?") or "").strip().lower()
@@ -101,7 +104,7 @@ def main():
             reels = rio.setdefault("reels", [])
             while len(reels) < n:
                 titulo = str(f.get("Título") or f"Reel {len(reels) + 1}")
-                reels.append({"titulo": {"es": titulo, "en": titulo}, "youtube": "", "facebook": "", "tiktok": ""})
+                reels.append({"titulo": {"es": titulo, "en": titulo}, "youtube": "", "facebook": "", "instagram": "", "tiktok": ""})
             destino = reels[n - 1]
         for plataforma, url in enlaces.items():
             if url and destino.get(plataforma) != url:

@@ -29,13 +29,13 @@ Continuous satellite flyovers that follow one river from source to mouth at a fi
 - New videos arrive in pairs: one river of the world + one Colombian river, each with a long video and several reels.
 - Long videos and reels have multilingual subtitles (es, en, fr, ru, zh, ar); the site itself is Spanish and English only.
 - Language is chosen from the browser language (Spanish → es, anything else → en), with a manual ES/EN switch that is remembered. No IP geolocation (user decision).
-- Platforms on the site: YouTube, Facebook, TikTok. Instagram deliberately left out (user decision).
+- Platforms on the site: YouTube, Facebook, Instagram (added 19 Dec 2026, account @world_rivers__) and TikTok. Instagram takes videos up to 20 minutes, so some long flyovers are not there and show no Instagram button.
 
 ## Capabilities and Constraints
 
 - No backend; GitHub Pages only.
 - Individual video URLs are not known yet: `data/videos.js` has empty slots; empty links fall back to the channel page.
-- Channel URLs: YouTube `UC5pqdGZcXtpsfUHL9JDLBiQ`, Facebook page id `61595658071878`, TikTok `@world_rivers_`.
+- Channel URLs: YouTube `UC5pqdGZcXtpsfUHL9JDLBiQ`, Facebook page id `61595658071878`, Instagram `@world_rivers__` (two underscores), TikTok `@world_rivers_`.
 - The project is not monetized; no ads, no tracking.
 
 ## Brand Commitments

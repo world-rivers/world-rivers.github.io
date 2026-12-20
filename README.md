@@ -10,7 +10,7 @@ Sitio de **World Rivers**: sobrevuelos satelitales de los ríos del mundo, del n
 python tools/importar_enlaces.py
 ```
 
-Copia los enlaces a `data/videos.js`, pone `publicado` según la columna "¿Publicado?" y, si hay un código nuevo, crea el río con lo mínimo (luego hay que completar su descripción, tramo, países e imagen). Una celda vacía no borra un enlace que ya exista. Necesita `openpyxl` (`pip install openpyxl`).
+Copia los enlaces (YouTube, Facebook, Instagram y TikTok) a `data/videos.js`, pone `publicado` según la columna "¿Publicado?" y, si hay un código nuevo, crea el río con lo mínimo (luego hay que completar su descripción, tramo, países e imagen). Una celda vacía no borra un enlace que ya exista. Necesita `openpyxl` (`pip install openpyxl`).
 
 ## Agregar o actualizar un río
 
@@ -23,7 +23,7 @@ Todo está en `data/videos.js` (es una lista en formato JSON precedida de `windo
    - `video.youtube`, `video.facebook`, `video.tiktok`: el sobrevuelo completo.
    - en cada reel: `youtube` (el Short), `facebook` (el reel) y `tiktok`.
    - Un enlace vacío (`""`) lleva a la página del canal en esa plataforma.
-   - Los videos **se ven dentro del sitio** en la plataforma que elija el visitante: en "Ver los videos", los botones YouTube, Facebook y TikTok cambian el reproductor del sobrevuelo completo, y los iconos de cada reel lo reproducen en vertical. Debajo del reproductor queda "↗ Abrir en …" por si alguien prefiere la app. Sirve cualquier forma de URL de YouTube (`watch?v=`, `youtu.be/`, `/shorts/`) y de TikTok (`/@world_rivers_/video/…`). **En Facebook usa el enlace directo** (`facebook.com/reel/…` o `/videos/…`), no el corto de "Compartir" (`facebook.com/share/v/…`): con ese el reproductor dice "Video no disponible". Ábrelo en el navegador y copia la dirección a la que lleva. El video tiene que ser público.
+   - Los videos **se ven dentro del sitio** en la plataforma que elija el visitante: en "Ver los videos", los botones YouTube, Facebook, Instagram y TikTok cambian el reproductor del sobrevuelo completo, y los iconos de cada reel lo reproducen en vertical. Debajo del reproductor queda "↗ Abrir en …" por si alguien prefiere la app. Sirve cualquier forma de URL de YouTube (`watch?v=`, `youtu.be/`, `/shorts/`) de Instagram (`instagram.com/reel/…`) y de TikTok (`/@world_rivers_/video/…`). **Instagram no acepta videos de más de 20 minutos**: si un video no está ahí, deja la celda vacía o con una nota (por ejemplo "> 20 minutos") y el sitio no muestra el botón de Instagram para ese video. **En Facebook usa el enlace directo** (`facebook.com/reel/…` o `/videos/…`), no el corto de "Compartir" (`facebook.com/share/v/…`): con ese el reproductor dice "Video no disponible". Ábrelo en el navegador y copia la dirección a la que lleva. El video tiene que ser público.
 3. `"publicado": true` lo muestra; `false` lo oculta (Murray y los tres de alta resolución están en `false` hasta que los subas).
 4. El **orden** de la lista es el orden en la página. El primer río publicado aparece arriba como "Último sobrevuelo": pon los nuevos al principio.
 5. Textos: cada campo tiene `"es"` y `"en"`.

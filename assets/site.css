@@ -219,6 +219,8 @@ body.view-region .top { position: static; width: 100%; background: var(--highlan
 .player { margin-bottom: 1.1rem; background: var(--ink); border-radius: 6px; overflow: hidden; }
 .player--wide { aspect-ratio: 16 / 9; max-width: 46rem; }
 .player--tall { aspect-ratio: 9 / 16; width: min(100%, 22rem); }
+/* Instagram's player carries its own header and buttons around the video */
+.player--ig { width: min(100%, 22rem); height: 41.5rem; background: #fff; }
 .player iframe { display: block; width: 100%; height: 100%; border: 0; }
 .player-facade { all: unset; position: relative; display: block; width: 100%; height: 100%; cursor: pointer; }
 .player-facade img { width: 100%; height: 100%; object-fit: cover; transition: opacity 0.3s var(--ease-out); }
