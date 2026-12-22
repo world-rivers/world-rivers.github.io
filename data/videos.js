@@ -242,6 +242,50 @@ window.WORLD_RIVERS = {
       "reels": []
     },
     {
+      "id": "cauca",
+      "region": [
+        "colombia",
+        "suramerica"
+      ],
+      "publicado": true,
+      "nombre": {
+        "es": "Río Cauca",
+        "en": "Cauca River"
+      },
+      "paises": {
+        "es": "Colombia",
+        "en": "Colombia"
+      },
+      "tramo": {
+        "es": "Del Macizo Colombiano al río Magdalena",
+        "en": "From the Colombian Massif to the Magdalena"
+      },
+      "descripcion": {
+        "es": "El segundo río de Colombia y el afluente más importante del Magdalena. Nace en los páramos del Macizo Colombiano, junto a la laguna del Buey, en el Parque Nacional Puracé; pasa por el embalse de Salvajina y recorre el valle del Cauca entre las cordilleras Occidental y Central, por Cali, Buga, Tuluá y Cartago. Luego se encajona por Antioquia, bajo el Puente de Occidente de Santa Fe de Antioquia, atraviesa el embalse de Hidroituango, recibe al Nechí en Caucasia y, en La Mojana, entrega sus aguas al Magdalena cerca de Pinillos. Mide unos 1.350 km, su cuenca abarca 63.300 km² y cruza siete departamentos.",
+        "en": "Colombia's second river and the most important tributary of the Magdalena. It rises in the páramos of the Colombian Massif, beside the Laguna del Buey in Puracé National Park; it passes the Salvajina reservoir and runs through the Cauca Valley between the Western and Central Andes, past Cali, Buga, Tuluá and Cartago. Then it cuts through Antioquia, under the Puente de Occidente at Santa Fe de Antioquia, crosses the Hidroituango reservoir, takes in the Nechí at Caucasia and, in La Mojana, joins the Magdalena near Pinillos. It is about 1,350 km long, its basin covers 63,300 km² and it crosses seven departments."
+      },
+      "imagenes": "Sentinel-2 · 10 m",
+      "km": 1358,
+      "duracion": "14:14",
+      "imagen": {
+        "src": "img/rivers/cauca",
+        "lugar": {
+          "es": "Caucasia, Antioquia",
+          "en": "Caucasia, Antioquia"
+        },
+        "lat": 7.95,
+        "lon": -75.13,
+        "ancho_km": 20.2
+      },
+      "video": {
+        "youtube": "https://youtu.be/u_RfAoaNZio",
+        "facebook": "https://www.facebook.com/reel/1049262774861585",
+        "instagram": "https://www.instagram.com/reel/DhOb6zxtEh6/",
+        "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721871113990507807"
+      },
+      "reels": []
+    },
+    {
       "id": "yangtze",
       "region": "asia",
       "publicado": true,
