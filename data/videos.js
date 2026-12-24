@@ -283,7 +283,88 @@ window.WORLD_RIVERS = {
         "instagram": "https://www.instagram.com/reel/DhOb6zxtEh6/",
         "tiktok": "https://www.tiktok.com/@world_rivers_/video/7721871113990507807"
       },
-      "reels": []
+      "reels": [
+        {
+          "titulo": {
+            "es": "El embalse de Salvajina",
+            "en": "The Salvajina reservoir"
+          },
+          "youtube": "https://youtube.com/shorts/znDWQo8sX2I",
+          "facebook": "https://www.facebook.com/reel/2991269381273733",
+          "instagram": "https://www.instagram.com/reel/DhUg7jft9ii",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722747047727729950"
+        },
+        {
+          "titulo": {
+            "es": "El Cauca pasando por Cali",
+            "en": "The Cauca passing Cali"
+          },
+          "youtube": "https://youtube.com/shorts/kUOdubLu-LY",
+          "facebook": "https://www.facebook.com/reel/1130102113184807",
+          "instagram": "https://www.instagram.com/reel/DhUjb7htxz0",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722752205517901086"
+        },
+        {
+          "titulo": {
+            "es": "Los meandros del Valle del Cauca",
+            "en": "The meanders of the Cauca Valley"
+          },
+          "youtube": "https://youtube.com/shorts/hRpAHI9WeQc",
+          "facebook": "https://www.facebook.com/reel/2196184507652752",
+          "instagram": "https://www.instagram.com/reel/DhUkZClN9UL",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722756261606853919"
+        },
+        {
+          "titulo": {
+            "es": "Cartago y La Virginia: llega el Risaralda",
+            "en": "Cartago and La Virginia: the Risaralda joins"
+          },
+          "youtube": "https://youtube.com/shorts/3DZzcMGtIPA",
+          "facebook": "https://www.facebook.com/reel/1753885916160585",
+          "instagram": "https://www.instagram.com/reel/DhUnf_MNbmw",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722763246087752990"
+        },
+        {
+          "titulo": {
+            "es": "Santa Fe de Antioquia y el Puente de Occidente",
+            "en": "Santa Fe de Antioquia and the Puente de Occidente"
+          },
+          "youtube": "https://youtube.com/shorts/Cerl7RvDQ8A",
+          "facebook": "https://www.facebook.com/reel/1179651654436771",
+          "instagram": "https://www.instagram.com/reel/DhUqRTUtxX7",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722768408588127519"
+        },
+        {
+          "titulo": {
+            "es": "Hidroituango",
+            "en": "Hidroituango"
+          },
+          "youtube": "https://youtube.com/shorts/HXBcM20fuh4",
+          "facebook": "https://www.facebook.com/reel/2361192341395007",
+          "instagram": "https://www.instagram.com/reel/DhUskW0tYUg",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722773218053999902"
+        },
+        {
+          "titulo": {
+            "es": "Caucasia y el Nechí",
+            "en": "Caucasia and the Nechí"
+          },
+          "youtube": "https://youtube.com/shorts/0BLh7kZ_pRs",
+          "facebook": "https://www.facebook.com/reel/1483748563240696",
+          "instagram": "https://www.instagram.com/reel/DhUuovHNpN9",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722778197573569822"
+        },
+        {
+          "titulo": {
+            "es": "La Mojana: donde el Cauca llega al Magdalena",
+            "en": "La Mojana: where the Cauca meets the Magdalena"
+          },
+          "youtube": "https://youtube.com/shorts/Ie1pxqRbuDI",
+          "facebook": "https://www.facebook.com/reel/1917384065811470",
+          "instagram": "https://www.instagram.com/reel/DhUwnC7tUCh",
+          "tiktok": "https://www.tiktok.com/@world_rivers_/video/7722782356301483294"
+        }
+      ]
     },
     {
       "id": "yangtze",
